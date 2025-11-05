@@ -1,0 +1,188 @@
+{
+  "user": [
+    {
+      "id": "a923",
+      "name": "vyshnavi",
+      "email": "vyshnavi@gmail.com",
+      "password": "12345",
+      "confirmPassword": "12345",
+      "role": "jobseeker"
+    },
+    {
+      "id": "a616",
+      "name": "rajesh",
+      "email": "rajesh123@gmail.com",
+      "password": "12345",
+      "confirmPassword": "12345",
+      "role": "jobseeker"
+    },
+    {
+      "id": "d3f6",
+      "name": "Sunil",
+      "email": "sunil@gmail.com",
+      "password": "147",
+      "confirmPassword": "147",
+      "role": "jobseeker"
+    },
+    {
+      "id": "81d9",
+      "name": "Sunil K",
+      "email": "sunilk@gmail.com",
+      "password": "123",
+      "confirmPassword": "123",
+      "role": "jobseeker"
+    },
+    {
+      "id": "e194",
+      "name": "Sunitha K",
+      "email": "suniltha@gmail.com",
+      "password": "1234",
+      "confirmPassword": "1234",
+      "role": "jobseeker"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "1",
+      "title": "Frontend Developer",
+      "company": "IBM",
+      "location": "Bangalore, India",
+      "salary": "₹6 LPA",
+      "jobType": "Full-time",
+      "image": "https://logowski.com/blog/ibm-new-logo-example_1690197059510.webp",
+      "description": "We are looking for a skilled React developer to build dynamic web applications.",
+      "requirements": [
+        "Strong knowledge of HTML, CSS, JavaScript",
+        "Experience with React.js",
+        "Knowledge of Redux (optional)"
+      ],
+      "postedDate": "2025-11-01"
+    },
+    {
+      "id": "2",
+      "title": "Backend Developer",
+      "company": "intel",
+      "location": "Hyderabad, India",
+      "salary": "₹10–15 LPA",
+      "jobType": "Full-time",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCoeceRzjhflrMc0ii8v7mRzWPeSzk0NLARw&s",
+      "description": "Backend developer with expertise in Node.js, Express, and MongoDB.",
+      "requirements": [
+        "Experience with Node.js and Express",
+        "Hands-on MongoDB knowledge",
+        "Understanding of authentication and APIs"
+      ],
+      "postedDate": "2025-10-28"
+    },
+    {
+      "id": "3",
+      "title": "UI/UX Designer",
+      "company": "Google",
+      "location": "Remote",
+      "salary": "₹6–9 LPA",
+      "jobType": "Remote",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkg4Maond4eyT1SJF_yYVlgY9XkAOrnMSHug&s",
+      "description": "Looking for a creative UI/UX designer to design modern user interfaces and user experiences.",
+      "requirements": [
+        "Knowledge of Figma, Adobe XD",
+        "Understanding of design principles",
+        "Ability to build prototypes"
+      ],
+      "postedDate": "2025-10-25"
+    },
+    {
+      "id": "j104",
+      "title": "Data Analyst",
+      "company": "Microsoft",
+      "location": "Chennai, India",
+      "salary": "₹5–8 LPA",
+      "jobType": "Full-time",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxHugd9Blvhu8OH0QcWXNbb3UCEB2QEmLC0w&s",
+      "description": "Seeking a Data Analyst with strong analytical skills and proficiency in Excel, SQL, and Power BI.",
+      "requirements": [
+        "Proficiency in Excel and SQL",
+        "Knowledge of Power BI or Tableau",
+        "Strong analytical and problem-solving skills"
+      ],
+      "postedDate": "2025-10-22"
+    },
+    {
+      "id": "j105",
+      "title": "Full Stack Developer",
+      "company": "Tata Consultancy Services",
+      "location": "Pune, India",
+      "salary": "₹7–11 LPA",
+      "jobType": "Full-time",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKWejCULMT41_uLPwnIK_m_K2wZt3ovQkcjA&s",
+      "description": "Need a full stack developer experienced in MERN stack for scalable web development.",
+      "requirements": [
+        "Strong knowledge of MongoDB, Express, React, Node.js",
+        "Experience with REST API development",
+        "Version control using Git"
+      ],
+      "postedDate": "2025-10-20"
+    },
+    {
+      "id": "j106",
+      "title": "Digital Marketing Specialist",
+      "company": "Wipro",
+      "location": "Mumbai, India",
+      "salary": "₹4–7 LPA",
+      "jobType": "Full-time",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVJ_Bp5VXYlV9QJbTa9x3ug5YEuOuhYEm0ig&s",
+      "description": "Hiring a digital marketing specialist to manage SEO, SEM, social media campaigns, and analytics.",
+      "requirements": [
+        "Experience in SEO, SEM, and social media marketing",
+        "Understanding of Google Analytics and Ads",
+        "Content strategy and branding skills"
+      ],
+      "postedDate": "2025-10-18"
+    }
+  ],
+  "applications": [
+    {
+      "id": "1f80",
+      "username": "vyshnavi",
+      "email": "vyshnavi@gmail.com",
+      "contact": "12345",
+      "resume": "erfrg",
+      "address": "vyhjsgbnn n",
+      "linkedin": "gyhhvbshyg ",
+      "experience": "",
+      "backlog": "yes"
+    },
+    {
+      "id": "6697",
+      "username": "rajesh",
+      "email": "rajesh123@gmail.com",
+      "contact": "45678923",
+      "resume": "thbsdh",
+      "address": "ymca road calicut",
+      "linkedin": "rajiseshlinkedim.com",
+      "experience": "",
+      "backlog": "no"
+    },
+    {
+      "id": "55cc",
+      "username": "rajesh",
+      "email": "rajesh123@gmail.com",
+      "contact": "qe34",
+      "resume": "r454",
+      "address": "calicut",
+      "linkedin": "rajeshLinkedlin",
+      "experience": "",
+      "backlog": "yes"
+    },
+    {
+      "id": "b6f1",
+      "username": "rajesh",
+      "email": "rajesh123@gmail.com",
+      "contact": "789523641",
+      "resume": "urjniuh",
+      "address": "kozhikode",
+      "linkedin": "likedlinlinlk",
+      "experience": "",
+      "backlog": "yes"
+    }
+  ]
+}
